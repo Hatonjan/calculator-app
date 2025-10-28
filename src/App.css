@@ -1,3 +1,57 @@
-.App {
-  text-align: center;
-}
+* {
+  margin-top: 8%;
+    font-family: sans-serif;
+    background-color: #262424;
+    color: whitesmoke;
+    text-align: center;
+  }
+
+  body {
+    margin: 0 40%;
+    padding: 0 0 5%;
+    border: 2px solid whitesmoke;
+    border-radius: 1.2rem;
+  }
+
+  p {
+    font-size: 2rem;
+    text-align: center;
+    margin-right: 5%;
+  }
+
+  input {
+    padding: 10px;
+    font-size: 1.2rem;
+    width: 80%;
+    display: block;
+    margin-bottom: 20px;
+    color: whitesmoke;
+    text-align: center;
+    border: 1px solid silver;
+    border-radius: 20px;
+    margin-left: 1.25rem;
+  }
+
+  button {
+    font-size: 1.2rem;
+    padding: 10px;
+    border: 1px solid gray;
+    background: silver;
+    color: black;
+    margin-right: 5px;
+    width: 3.7rem;
+    border-radius: 40px;
+    font-weight: bolder;
+  }
+
+  button:nth-last-child(2),
+  button:nth-last-child(1) {
+    background: orange;
+    color: black;
+  }
+
+  button img {
+    display: flexbox;
+    background-color: orange;
+    height: 1.2rem; 
+  }
